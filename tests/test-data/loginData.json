@@ -1,0 +1,12 @@
+{
+  "validUsers": [
+    { "email": "valid_user@example.com", "password":"validPass123" }
+  ],
+  "invalidUsers": [
+    { "email": "valid_user@example.com", "password": "wrongpass" }],
+
+  "invalidEmails": [
+    { "email": "invalidemail", "password": "validPass123" },
+    { "email": "user2example.com", "password": "" }
+    ]
+}
